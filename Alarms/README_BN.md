@@ -42,7 +42,7 @@
 4. একটি **username** দিন — শেষে অবশ্যই `bot` থাকতে হবে (যেমন: `my_futures_paper_bot`)।
 5. BotFather আপনাকে একটি **টোকেন** দেবে, যেমন:
    ```
-   <TELEGRAM_BOT_TOKEN>
+   1234567890:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw
    ```
 6. এই টোকেনটি কপি করে রাখুন — এটাই `.env`-এর `TELEGRAM_BOT_TOKEN`।
 7. ⚠️ টোকেন কাউকে দেবেন না — এটা বটের সম্পূর্ণ নিয়ন্ত্রণ।
@@ -133,7 +133,7 @@ python main.py
 ### `.env` উদাহরণ
 ```env
 MODE=DEMO
-TELEGRAM_BOT_TOKEN=<TELEGRAM_BOT_TOKEN>
+TELEGRAM_BOT_TOKEN=1234567890:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw
 ALLOWED_TELEGRAM_USER_ID=123456789
 FIREBASE_CREDENTIALS_PATH=./serviceAccountKey.json
 DEFAULT_SYMBOLS=ETHUSDT,BTCUSDT
